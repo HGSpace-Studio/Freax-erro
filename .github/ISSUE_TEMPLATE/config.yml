@@ -1,0 +1,11 @@
+blank_issues_enabled: true
+contact_links:
+  - name: Freax 错误码完整目录
+    url: https://github.com/HGSpace-Studio/freax-kernel/blob/main/Documentation/error-codes.md
+    about: 内核与用户态崩溃错误码及处理建议
+  - name: Freax 崩溃界面说明
+    url: https://github.com/HGSpace-Studio/freax-kernel/blob/main/Documentation/crash-screen.md
+    about: 黑屏文案、kernel/System 前缀与复现门禁
+  - name: HGSpace 官网文章区
+    url: https://www.hgspace.work
+    about: Freax 操作系统日志、错误码说明与路线图文章
